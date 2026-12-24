@@ -150,6 +150,8 @@ Second Me继续发展为AI的开源身份基础设施。以下是5月的计划�
 
 Second Me是在Apache License 2.0下许可的开源软件。更多详情请参见[LICENSE](LICENSE)文件。
 
+本仓库是 [mindverse/Second-Me](https://github.com/mindverse/Second-Me) 的 fork。上游内容仍采用 Apache License 2.0，上游许可证原文和版权声明完整保留在 [LICENSE](LICENSE) 中。本 fork 中由 yknothing 拥有的修改和新增内容采用 MIT + NO CLAUDE License (MITNC-1.0)，同样收录在 LICENSE 文件中。
+
 [license]: ./LICENSE
 
 ## Star历史

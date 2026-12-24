@@ -206,6 +206,8 @@ Made with [contrib.rocks](https://contrib.rocks).
 
 Second MeはApache License 2.0の下でライセンスされたオープンソースソフトウェアです。詳細については、[LICENSE](LICENSE)ファイルを参照してください。
 
+このリポジトリは[mindverse/Second-Me](https://github.com/mindverse/Second-Me)のフォークです。アップストリームの内容は引き続きApache License 2.0の下にあり、アップストリームのライセンス本文と著作権表示は[LICENSE](LICENSE)にそのまま保持されています。このフォークにおけるyknothingが権利を持つ変更および追加部分は、同じLICENSEファイルに含まれるMIT + NO CLAUDE License (MITNC-1.0)の下で提供されます。
+
 [license]: ./LICENSE
 
 ## Star History
